@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Heintzmann</title>
+  <meta name="description" content="Lucas Heintzmann — Étudiant en BTS SIO SLAM, candidat en L3 MIAGE en alternance à Grenoble (sept. 2027). Développement logiciel, systèmes et projets open source." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#top" class="site-name">Lucas Heintzmann</a>
+
+      <nav class="site-nav" aria-label="Navigation">
+        <a href="#projects" data-i18n="nav.projects">Projets</a>
+        <a href="#journey" data-i18n="nav.journey">Parcours</a>
+        <a href="#skills" data-i18n="nav.skills">Compétences</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button id="lang-toggle" class="ctrl-btn mono" type="button" aria-label="Switch language">EN</button>
+        <span class="ctrl-sep" aria-hidden="true">/</span>
+        <button id="theme-toggle" class="ctrl-btn" type="button" aria-label="Changer de thème">
+          <span class="theme-label-dark">Clair</span>
+          <span class="theme-label-light">Sombre</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <!-- INTRO -->
+    <section class="intro">
+      <p class="intro-kicker mono" data-i18n="hero.badge">Grenoble • Alternance L3 MIAGE • Septembre 2027</p>
+      <h1 class="intro-title" data-i18n="hero.title">Développeur logiciel &amp; systèmes.</h1>
+      <p class="intro-lead" data-i18n="hero.lead">
+        Étudiant en 2ème année de BTS SIO (option SLAM) après une L1 Informatique, je prépare mon entrée en L3 MIAGE en alternance à l'Université Grenoble Alpes. Je construis des applications métier, des outils système et des projets open source en C#/.NET, Rust, Java, Python et TypeScript.
+      </p>
+
+      <dl class="meta-strip" id="facts-grid"></dl>
+
+      <div class="intro-links">
+        <a id="hero-email-link" class="link-primary" href="mailto:lheintzmann1@disroot.org">lheintzmann1@disroot.org</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="https://github.com/lheintzmann1" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="https://www.linkedin.com/in/lheintzmann1" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+        <span class="dot" aria-hidden="true">·</span>
+        <a href="https://codeberg.org/lheintzmann1" target="_blank" rel="noopener noreferrer">Codeberg ↗</a>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="block" id="projects">
+      <div class="block-head">
+        <h2 data-i18n="projects.title">Projets</h2>
+        <div class="filter-tabs" id="project-filters" role="tablist" aria-label="Filtrer les projets"></div>
+      </div>
+
+      <div class="project-list" id="projects-grid"></div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="block" id="journey">
+      <div class="block-head">
+        <h2 data-i18n="journey.title">Parcours</h2>
+      </div>
+
+      <div class="entry-list" id="timeline"></div>
+    </section>
+
+    <!-- SKILLS & CERTIFICATIONS -->
+    <section class="block" id="skills">
+      <div class="block-head">
+        <h2 data-i18n="skills.title">Compétences</h2>
+      </div>
+
+      <dl class="skills-table" id="skills-grid"></dl>
+
+      <div class="subblock">
+        <h3 class="subblock-title" data-i18n="certifications.title">Certifications</h3>
+        <ul class="cert-list" id="cert-list"></ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="block block-last" id="contact">
+      <div class="block-head">
+        <h2 data-i18n="contact.title">Contact</h2>
+      </div>
+
+      <p class="contact-text" data-i18n="contact.lead">
+        Disponible dès septembre 2027 sur Grenoble et ses alentours pour une alternance en L3 MIAGE (rythme 15 jours en entreprise / 15 jours à l'université, perspective Master MIAGE).
+      </p>
+
+      <div class="contact-row">
+        <a class="mono contact-email" id="mailto-btn" href="mailto:lheintzmann1@disroot.org">
+          <span id="contact-email"></span>
+        </a>
+        <button type="button" class="copy-btn mono" id="copy-email-btn" data-i18n="contact.copy">Copier</button>
+      </div>
+
+      <div class="social-row" id="social-links"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="mono">© <span id="year"></span> Lucas Heintzmann</span>
+      <a href="#top" class="mono muted">↑ Top</a>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
