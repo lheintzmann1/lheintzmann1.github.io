@@ -224,7 +224,7 @@ const CONTENT = {
     certifications: {
       title: "Certifications",
       items: [
-        { name: "C++ Advanced", issuer: "Cisco", date: "Déc. 2026", url: "https://www.credly.com/badges/306d269d-4e6b-4ae3-89ec-10518f5e4583/public_url" },
+        { name: "C++ Advanced", issuer: "Cisco", date: "Déc. 2026", url: "https://www.credly.com/badges/306d269d-4e6b-4ae3-89ec-10518f5e4583/linked_in_profile" },
         { name: "C++ Essentials 2", issuer: "Cisco", date: "Nov. 2026", url: "https://www.credly.com/badges/63e369df-36b2-4c85-8006-2b44ea63cfd7/linked_in_profile" },
         { name: "C++ Essentials 1", issuer: "Cisco", date: "Sept. 2026", url: "https://www.credly.com/badges/0632fe4f-76fd-4f69-a787-961749b4ebce/linked_in_profile" },
         { name: "C Essentials 2", issuer: "Cisco", date: "Sept. 2026", url: "https://www.credly.com/badges/9b4f8c14-1085-4dfa-9531-2b18a6d57c55/linked_in_profile" },
@@ -460,7 +460,7 @@ const CONTENT = {
     certifications: {
       title: "Certifications",
       items: [
-        { name: "C++ Advanced", issuer: "Cisco", date: "Dec 2026", url: "https://www.credly.com/badges/306d269d-4e6b-4ae3-89ec-10518f5e4583/public_url" },
+        { name: "C++ Advanced", issuer: "Cisco", date: "Dec 2026", url: "https://www.credly.com/badges/306d269d-4e6b-4ae3-89ec-10518f5e4583/linked_in_profile" },
         { name: "C++ Essentials 2", issuer: "Cisco", date: "Nov 2026", url: "https://www.credly.com/badges/63e369df-36b2-4c85-8006-2b44ea63cfd7/linked_in_profile" },
         { name: "C++ Essentials 1", issuer: "Cisco", date: "Sept 2026", url: "https://www.credly.com/badges/0632fe4f-76fd-4f69-a787-961749b4ebce/linked_in_profile" },
         { name: "C Essentials 2", issuer: "Cisco", date: "Sept 2026", url: "https://www.credly.com/badges/9b4f8c14-1085-4dfa-9531-2b18a6d57c55/linked_in_profile" },
